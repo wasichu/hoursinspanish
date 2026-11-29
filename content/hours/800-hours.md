@@ -23,7 +23,7 @@ hours = 800
 - Daily input since 750: ~2 hours 23 minutes per day (50 hours over roughly 21 days)
 - Main input: Dreaming Spanish and YouTube, still mostly intermediate and advanced learner content, with a small but growing amount of material intended for native / fluent speakers
 - Reading: Finished [*Antes de ser libres*][ammo-adsl] by Julia Alvarez. Next up is [*La tregua*][ammo-la-tregua] by Mario Benedetti
-- Speaking: Finished a short run of [Preply][preply] conversation lessons, about six 50-minute sessions and five hours of conversation in all. Taking a break for the holidays
+- Speaking: Finished a short run of [Preply][preply] conversation lessons, about six 50-minute sessions and five hours of conversation in all
 
 Eight hundred hours. Wow.
 
