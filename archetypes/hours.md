@@ -5,7 +5,6 @@ date = "{{ .Date }}"
 draft = true
 
 tags = ["hours"]
-series = ["hours-log"]
 
 summary = ""
 

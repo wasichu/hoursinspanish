@@ -4,7 +4,6 @@ date = "2026-11-08T11:22:00-06:00"
 draft = false
 
 tags = ["hours", "reading", "speaking", "vocabulary"]
-series = ["hours-log"]
 
 summary = "Comprehension is becoming more dependable, speaking remains humbling, and learning Spanish is changing the way I listen, read, and even think about conversation."
 

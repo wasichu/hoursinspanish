@@ -4,7 +4,6 @@ date = "2026-06-23T09:49:27-05:00"
 draft = false
 
 tags = ["hours", "reading", "music", "vocabulary"]
-series = ["hours-log"]
 
 summary = "Notable but quieter progress compared to months ago with a better sense for the input level that will get me to the next level."
 +++

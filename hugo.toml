@@ -20,7 +20,6 @@ enableRobotsTXT = true
 
 [taxonomies]
   tag = "tags"
-  series = "series"
 
 [params]
   description = "A running log of acquiring Spanish through comprehensible input: what improves, what needs improvement, and how it feels over time."

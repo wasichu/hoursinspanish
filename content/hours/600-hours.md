@@ -4,7 +4,6 @@ date = "2026-09-03T09:01:01-05:00"
 draft = false
 
 tags = ["hours", "speaking", "reading", "crosstalk", "music"]
-series = ["hours-log"]
 
 summary = "Spanish feels faster and more immediate, crosstalk has become genuinely conversational, and native content still reveals how far I have to go."
 
