@@ -39,7 +39,7 @@ I don't have some spectacular new ability to announce at 800 hours. Mostly, I've
 
 I've really been enjoying [Alma's][ds-alma-advanced] [advanced][ds-alma-advanced-2] Dreaming Spanish [videos][ds-alma-advanced-3]. She speaks pretty quickly, which I like, but what stands out is how clearly she presents her ideas. Her explanations are organized, logical, and easy to follow. She usually has a distinct thesis for each video and knows how to develop it. The time flies by.
 
-Contrastingly, I've noticed the opposite with some of Marce's videos and Andrea's earlier material: I can understand most of the words and still have trouble following the story when somebody jumps around, goes off on tangents, or leaves out context. An articulate, fast speaker can sometimes be easier for me to understand than a slower, more disorganized one.
+By contrast, I've noticed the opposite with some of Marce's videos and Andrea's earlier material[^former-ds-guides]: I can understand most of the words and still have trouble following the story when they jump around, go off on tangents, or leave out context. An articulate, fast speaker can sometimes be easier for me to understand than someone speaking more slowly whose story is harder to follow.
 
 I've also been getting a lot from [videos by *Clases con Clau*][galician-creator], a Spanish professor from Galicia. She speaks very quickly, has a lovely accent, and offers interesting takes on language learning. I enjoy being challenged by her speed.
 
@@ -51,15 +51,15 @@ One thing I want to clarify is that my habit of seeking out different accents is
 
 I found that a lot of the work was simply getting accustomed to a particular person. It's not only pronunciation. People have their favorite expressions, their own rhythms, and their own ways of organizing stories or explaining ideas. After enough exposure, someone who once seemed almost impossible to follow can become quite comfortable to listen to.
 
-Now I have a nice rotation of YouTube creators from different places. I'll get into that below, but in this stretch I've amassed a stable collective of distinct voices, and sampling distinct dialects is a steady part of my Spanish diet. 
+Now I have a rotation of YouTube creators from different places, and hearing different dialects has become a steady part of my Spanish diet. I'll get into that below.
 
 ### Reading is becoming more about the book
 
-I finished [*Antes de ser libres*][ammo-adsl] by Julia Alvarez. The language was quite accessible throughout. There was plenty of vocabulary I didn't know, but not so much that it kept disrupting my reading. I was generally following the story rather than struggling to decode the sentences. Looking up new vocabulary is a lot less disruptive to the flow of reading compared to deciphering entire sentences, and my level at this point increasingly made it possible to stay in the story, to stay in Spanish and not 
+I finished [*Antes de ser libres*][ammo-adsl] by Julia Alvarez. The language was quite accessible throughout. There was plenty of vocabulary I didn't know, but not so much that it kept disrupting my reading. I was generally following the story rather than struggling to decode the sentences. Looking up new vocabulary is a lot less disruptive to the flow of reading compared to deciphering entire sentences, and my level at this point increasingly made it possible to stay in the story, to stay in Spanish and not disrupt the narrative.
 
 As for the book itself, I thought it was quite good, though not one of my favorites. The long diary section near the end, while the narrator and her mother were hiding, dragged a little for me. I'm impatient with drawn-out resolutions in movies, too. Sometimes I can see where things are going and just want the story to get to the point.
 
-But it picked up considerably toward the end. Once the narrator was in the United States, I found the emotional and psychological portrait of her much more compelling. There's something jarring about an ordinary coming-of-age story unfolding against the backdrop of a dictatorship, especially when the girl's father and uncle are involved in a plot to assassinate the dictator. It's a pretty insane situation to be living through, let alone for a 12 year old.
+But it picked up considerably toward the end. Once the narrator was in the United States, I found the emotional and psychological portrait of her much more compelling. There's something jarring about an ordinary coming-of-age story unfolding against the backdrop of a dictatorship, especially when the girl's father and uncle are involved in a plot to assassinate the dictator. It's a pretty insane situation to be living through, let alone for a 12-year-old.
 
 However, I was mildly disappointed to discover that [*Antes de ser libres*][ammo-adsl] was originally written in English. The same is true of [*Solito*][ammo-solito][^solito-translation], which I'd planned to read next. I recognize that a quality translation is still good Spanish, but I'm increasingly interested in reading works that were conceived and written in the language I'm acquiring.
 
@@ -145,13 +145,13 @@ Next up is [*La tregua*][ammo-la-tregua] by the Uruguayan writer Mario Benedetti
 
 One of my recent speaking lessons was especially enjoyable because, for once, I wasn't worried about whether I could fill the 50 minutes. We talked about how my tutor experiences speaking English versus Spanish, and then wandered into the relationship between simplicity and complexity in writing, graphic design, food, and lifestyle.
 
-Another lesson involved Jesús Quintero's interviews, which my tutor recommended, and some of the flamenco I'd been exploring after my tutor recommended [this incredible song][flamenco-rec] and set me off on a flamenco-kick. I told my tutor about Fundación Juan March, which he hadn't heard of. He shared a map of philosophical ideas he'd been working on, and I showed him something similar about philosophy of mind and consciousness from Closer to Truth.
+Another lesson involved Jesús Quintero's interviews, which my tutor recommended, and some of the flamenco I'd been exploring after he introduced me to [this incredible song][flamenco-rec] and set me off on a flamenco kick. I told my tutor about Fundación Juan March, which he hadn't heard of. He shared a map of philosophical ideas he'd been working on, and I showed him something similar about philosophy of mind and consciousness from Closer to Truth.
 
 I was making mistakes the whole time, I'm sure, but the conversation itself was interesting. I was sharing things I'd discovered in Spanish with another person, and he was sharing things with me. That's the point of all of this.
 
 I wouldn't claim that this was an entirely new experience. I've been able to discuss interesting things in earlier lessons, too. What changed a bit was how I approached it: less worrying about filling the time or finding the perfect sentence, more trying to keep the conversation moving.
 
-### Back to the woodshop
+### Back to the woodshed
 
 The speaking lessons also made me think about my expectations of myself. I have a tendency to imagine an unusually capable future version of myself. I want to be great at things, sometimes much faster than is realistic. Then I can get discouraged when actual performance doesn't match the version I've imagined.
 
@@ -159,7 +159,7 @@ That can make a simple speaking mistake feel much bigger than it is.
 
 I've been trying to let go of some of that. Speaking is the ultimate goal, in the sense that I want to connect with people in Spanish. But I don't have to schedule lessons right now to prove I'm moving toward it. There's still an enormous amount for me to gain from listening and reading, and those are activities I genuinely love.
 
-I described it to myself as going back to the woodshop to practice my licks for a while. I've stepped out and tried playing with other people. It was fun, I learned something, and now I'm happy to spend some more time listening and absorbing the music before going back on stage with new material.
+I described it to myself as going back to the woodshed to practice my licks for a while. I've stepped out and tried playing with other people. It was fun, I learned something, and now I'm happy to spend some more time listening and absorbing the music before going back on stage with new material.
 
 ---
 
@@ -175,9 +175,9 @@ I like that the process keeps humbling me. I'll understand an hour of fast Spani
 
 There's so much left to acquire. That isn't depressing to me. It's exciting.
 
-I've been occasionally thinking of the experience using the hackneyed analogy of climbing a mountain. I want to keep going higher, of course, but I also want to enjoy the view from wherever I happen to be. I've already climbed far enough to see things I couldn't have imagined when I started.
+I've been thinking of the experience like hiking uphill. I want to keep going higher, of course, but I also want to enjoy the view from wherever I happen to be. I've already climbed far enough to see things I couldn't have imagined or adequately conceptualized when I started.
 
-And now 1,000 hours is coming into view. After this, there are just three more 50-hour updates before that milestone. I originally committed to documenting this through at least 1,000 hours, and I'll decide then whether to keep posting so frequently.
+And now 1,000 hours is coming into view. There are just three more 50-hour updates before the 1,000-hour post. I originally committed to documenting this through at least 1,000 hours, and I'll decide then whether to keep posting so frequently.
 
 But the blog and the numbers aren't the point. I don't expect to become magically fluent at 1,000 hours. I expect to keep listening, reading, talking when I can, making mistakes, and learning.
 
@@ -214,3 +214,5 @@ Eight hundred hours is an enormous amount of time. I'm proud of that. But I'm ev
 
 [flamenco]: https://www.youtube.com/watch?v=bP3QHxamyls
 [flamenco-rec]: https://www.youtube.com/watch?v=ieiy3bG3DKE
+
+[^former-ds-guides]: Marce and Andrea were Dreaming Spanish guides a few years ago and are no longer active on the platform.
