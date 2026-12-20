@@ -5,7 +5,7 @@ draft = false
 
 tags = ["hours", "listening", "speaking", "vocabulary", "accents"]
 
-summary = "I can follow live chess commentary in Spanish, I'm amazed by how much English I know, and I recently understood part of a conversation I heard ten years ago in Miami."
+summary = "Spanish is increasingly becoming a way to explore things I'm already curious about, from live chess commentary to Schopenhauer. I even found myself understanding a conversation I'd recorded ten years ago in Miami."
 
 hours = 850
 +++
