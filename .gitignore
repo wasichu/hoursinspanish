@@ -2,6 +2,7 @@ public/
 resources/_gen/
 notes/
 .hugo_build.lock
+/.wrangler/
 .codex
 
 # Vim
